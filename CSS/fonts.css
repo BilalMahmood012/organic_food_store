@@ -4,5 +4,5 @@
 
 @font-face{
     font-family: 'Roboto';
-    src: '../fonts/Roboto-Regular.ttf';
+    src: url('../fonts/Roboto/Roboto-Regular.ttf');
 }
